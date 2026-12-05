@@ -9,6 +9,8 @@ website:
         text: Home
       - href: https://ktwiener.github.io/ispe-simulation-workshop/
         text: ISPE Simulation Workshop
+      - href: https://ktwiener.github.io/ps-workshop-2026/
+        text: SER Propensity Score Workshop
       - href: Wiener_CV_Aug26.pdf
         text: CV
       
