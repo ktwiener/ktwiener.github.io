@@ -11,6 +11,8 @@ website:
         text: ISPE Simulation Workshop
       - href: https://ktwiener.github.io/ps-workshop-2026/
         text: SER Propensity Score Workshop
+      - href: https://ktwiener92-missing-eligibility.share.connect.posit.cloud/
+        text: "WIP: Missing eligibility criteria"
       - href: Wiener_CV_Dec26.pdf
         text: CV
       
