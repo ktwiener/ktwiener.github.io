@@ -26,5 +26,12 @@
     "title": "Catie Wiener",
     "section": "Experience",
     "text": "Experience\nTarget RWE | Senior Statistician | June 2019 - August 2022\nQuintiles | Statistical Programmer | August 2014 - July 2017"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Workshop\n\nISPE Simulation Symposium/Workshop\nMaterials from the workshop “Fake World Data, Real World Problems” presented in Milan, Italy at the 42nd Annual Meeting of the International Society of Pharmacoepidemiology.\n\n\n\n Workshop\n\nSER Propensity Score Workshop\nMaterials from the 2025-2026 pre-conference SER workshop “Modern use of propensity scores: weighting, estimands, and moving beyond the bootstrap for variance estimation”.\n\n\n\n Work in progress\n\nMissing Eligibility Criteria\nOngoing work on handling missing eligibility criteria. Motivated by missing viral load in EHR data when using it to identify treatment-naive people with HIV presenting to care."
   }
 ]
