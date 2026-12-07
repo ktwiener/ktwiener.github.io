@@ -1,0 +1,35 @@
+---
+title: "Projects"
+toc: false
+---
+
+::: {.project-grid}
+
+::: {.project-tile}
+<a href="https://ktwiener.github.io/ispe-simulation-workshop/" target="_blank"></a>
+[Workshop]{.project-tag}
+
+### ISPE Simulation Symposium/Workshop
+
+Materials from the workshop "Fake World Data, Real World Problems" presented in Milan, Italy at the 42nd Annual Meeting of the International Society of Pharmacoepidemiology.
+:::
+
+::: {.project-tile}
+<a href="https://ktwiener.github.io/ps-workshop-2026/" target="_blank"></a>
+[Workshop]{.project-tag}
+
+### SER Propensity Score Workshop
+
+Materials from the 2025-2026 pre-conference SER workshop "Modern use of propensity scores: weighting, estimands, and moving beyond the bootstrap for variance estimation".
+:::
+
+::: {.project-tile}
+<a href="https://ktwiener92-missing-eligibility.share.connect.posit.cloud/" target="_blank"></a>
+[Work in progress]{.project-tag .wip}
+
+### Missing Eligibility Criteria
+
+Ongoing work on handling missing eligibility criteria. Motivated by missing viral load in EHR data when using it to identify treatment-naive people with HIV presenting to care. 
+:::
+
+:::
